@@ -1,4 +1,4 @@
 # Roadmap of enhancements
-- [x] Implemented support for internet connection through ethernet
+- [x] Implement support for internet connection through ethernet
 - [ ] Implement desktop mode
-- [ ] Design minimalistic theme
+- [ ] Design minimalist theme

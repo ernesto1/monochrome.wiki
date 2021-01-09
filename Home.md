@@ -1,4 +1,4 @@
 # Roadmap of enhancements
-- [x] In the absence of wifi, the upload/download meters should work when connected to a network through an ethernet cable
+- [x] Implemented support for internet connection through ethernet
 - [ ] Implement desktop mode
 - [ ] Design minimalistic theme

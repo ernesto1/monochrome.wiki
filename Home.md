@@ -1,6 +1,7 @@
 # Items to configure
+These are the particular settings you may need to tweak in order to customize this conky configuration to your particular system.
 ## Network devices
-Each linux distribution has a different convention for naming their network devices.  Even Fedora at some point change their own convention.  Conky requires the name of your wifi and/or ethernet card in order to monitor its usage.
+Each linux distribution follows a different convention for naming their network devices.  Even Fedora at some point change their own convention.  Conky requires the **name of your wifi and/or ethernet card** in order to monitor its usage.
 
 Run the `netstat` command to find out what your device names are:
 ```
@@ -11,7 +12,13 @@ lo              65536       27      0      0 0            27      0      0      
 virbr0           1500        0      0      0 0             0      0      0      0 BMU
 wlp4s0           1500    10041
 ```
-`enp6s0` is my ethernet card and `wlp4s0` is my wifi.  If you are not familiar with your distribution's naming convention, you can just plug the available values into the conky config until you see the network monitors registering activity for the right device.
+In Fedora 32, `enp6s0` is my ethernet card and `wlp4s0` is my wifi.  
+
+If you are not familiar with your distribution's naming convention, you can just plug the available values into the conky config until you see the network monitors registering activity for the right device.
 
 ## USB drives
-...
+The configuration for the different USB devices requires the mount point your distribution uses when you plug the device in.
+
+Fedora 32 places the mount point in the `/run/media/<user>` folder.  Where `<user>` is your user id.  My USB thumbdrive for example is mounted under `/run/media/ernesto/sandisk`.
+
+You have to **configure** the proper **mount point for each** of your USB devices.

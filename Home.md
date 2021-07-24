@@ -10,7 +10,7 @@ Iface             MTU    RX-OK RX-ERR RX-DRP RX-OVR    TX-OK TX-ERR TX-DRP TX-OV
 enp6s0           1500        0      0      0 0             0      0      0      0 BMU
 lo              65536       27      0      0 0            27      0      0      0 LRU
 virbr0           1500        0      0      0 0             0      0      0      0 BMU
-wlp4s0           1500    10041
+wlp4s0           1500    10041      0      0 0          7473      0      0      0 BMRU
 ```
 In Fedora 32, `enp6s0` is my ethernet card and `wlp4s0` is my wifi.  
 
@@ -19,6 +19,6 @@ If you are not familiar with your distribution's naming convention, you can just
 ## USB drives
 The configuration for the different USB devices requires the mount point your distribution uses when you plug the device in.
 
-Fedora 32 places the mount point in the `/run/media/<user>` folder.  Where `<user>` is your user id.  My USB thumbdrive for example is mounted under `/run/media/ernesto/sandisk`.
+Fedora 32 places the mount point in the `/run/media/<user>` folder.  Where `<user>` is your user id.  My USB thumbdrive for example, is mounted under `/run/media/ernesto/sandisk`.
 
 You have to **configure** the proper **mount point for each** of your USB devices.

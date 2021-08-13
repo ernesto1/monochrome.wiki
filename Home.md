@@ -21,9 +21,26 @@ The `dnfPackageLookup.bash` script uses Fedora's pacakge manager `dnf` in order 
 
 If you come from a different distro, you will have to update this script to use your distro's package manager instead.
 
+## hard drive i/o
+The hard disk conky requires
+- The device name, ex. `/dev/sdc`
+- The mount point of each partition within the disk, ex. `/media/movies`
+
+You can run the `df -h` command to find these details, below is a simplified output of this command
+
+```
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        50G   26G   22G  55% /
+/dev/sda3       289G  119G  156G  44% /home
+/dev/sdc        2.7T  2.1T  541G  80% /media/photos  < a partition's mount point under /dev/sdc
+/dev/sdc        2.7T  1.1T  1.6T  41% /media/movies  < a partition's mount point under /dev/sdc
+```
+Alternatively you could use *gnome disks* to get these details.
+
 ## USB drives
 The configuration for the different USB devices requires the mount point your distribution uses when you plug the device in.
 
-Fedora 32 places the mount point in the `/run/media/<user>` folder.  Where `<user>` is your user id.  My USB thumbdrive for example, is mounted under `/run/media/ernesto/sandisk`.
+Fedora 32 places the mount point in the `/run/media/<user>` folder.  Where `<user>` is your user id.  My USB thumbdrive for example, is mounted under `/run/media/ernesto/sandisk`.  The `df` command explained in the prior section can help you with this.
 
 You have to **configure** the proper **mount point for each** of your USB devices.

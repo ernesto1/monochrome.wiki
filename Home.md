@@ -38,6 +38,8 @@ Filesystem      Size  Used Avail Use% Mounted on
 ```
 Alternatively you could use *gnome disks* to get these details.
 
+If your disk has multiple partitions, you will have to add each individual partition entry into the configuration.
+
 ## USB drives
 The configuration for the different USB devices requires the mount point your distribution uses when you plug the device in.
 

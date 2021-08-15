@@ -1,17 +1,17 @@
-Ever since I started using linux back in 2005, I became facinated with widgets.  At the time, selections were scarce and the only option was a framework called gdesklets.
+When I first started using linux back in 2005, I became facinated with widgets for monitoring your desktop.  At the time, selections were scarce and the only option was a framework called gDesklets.
 
 gDesklets allowed users to create widgets for their desktop; many people built things for it but there was never any *cohesive theme* that would elegantily visualize your desktop.  You had bits and pieces that you could mix together but they never visually blended well.
 
-**Conky** was a breakthrough when it come to monitoring.  In its raw form it catered to the *command line text crowd* but I knew it could be harnessed to create stunning UI visuals.
+Conky was a breakthrough when it came to monitoring.  In its raw form it catered to the *command line text crowd*.  I wanted to harness it to create stunning UI visuals,  the widget theme I would have loved to have back in 2005.
 
-What follows is my journey into striving to create that visual eye candy to monitor a system. 
+What follows is my journey into striving to create that visual eye candy to monitor a system.
 
 # Proof of concept
 ## Into the conky worm hole
 The general idea was for each device to have a "physical form" and it's state information to be shown within it.  For example:
 
 - The laptop's battery would be a battery where you can see the energy being drained from it
-- The download speed would be represented by an ethernet port and any download traffic would be a graph flowing within it
+- The download speed would be represented by an ethernet port and any download network traffic would be a graph flowing within it
 
 ![1st laptop](images/1366x768.1.png )
 
@@ -63,7 +63,10 @@ The connected/disconnected state of a USB devices would now be shown by the colo
 ![screenshot](images/1920x1200.3.png)
 
 ## 4th iteration
-This iteration become the official version for a while.  Your **eyes** have to **travel less** if all the CPU and memory information is nearby on the screen.
+The left side bar for displaying cpu and memory processes was dropped.  Your **eyes** have to **travel less** if all the CPU and memory information is nearby on the screen.
+
+This iteration become the official version for a while.
+
 ![desktop 4th](https://github.com/ernesto1/monochrome/blob/39e825bf410eb5451bf38c181b0a3c59e75d111d/images/large-v04.png)
 
 ## 5th iteration

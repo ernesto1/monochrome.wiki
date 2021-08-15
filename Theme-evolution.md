@@ -62,16 +62,18 @@ The connected/disconnected state of a USB devices would now be shown by the colo
 
 ![screenshot](images/1920x1200.3.png)
 
-## 4th iteration
+## First release to the public
 The left side bar for displaying cpu and memory processes was dropped.  Your **eyes** have to **travel less** if all the CPU and memory information is nearby on the screen.
 
-This iteration become the official version for a while.
+It was at this point that I release the conky theme for the first time on github.
 
 ![desktop 4th](https://github.com/ernesto1/monochrome/blob/39e825bf410eb5451bf38c181b0a3c59e75d111d/images/large-v04.png)
 
-## 5th iteration
-Embracing the use of a right panel bar.
-
-The additional hard disk i/o conky was redesigned.  When placed on the side bar it felt too busy.
+## Theme maturity
+- Device images were resized in order to keep the height consistend across widgets.
+- Preference for a panel to be a single level.  
+Note the use of the bottom and right side of the screen for placing all the widgets.
+- Some elements were removed in order to reduce the clutter, ex. disk partition icons were replaced for a simple text listing, the fedora icon was removed.
+- USB device state scheme was changed again
 
 ![latest](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/1920x1200.png)

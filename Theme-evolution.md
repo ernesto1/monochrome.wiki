@@ -1,6 +1,8 @@
 A trip down memory lane.
+## Laptop mode
 
-## 1920x1200 pixels
+## Desktop mode
+The desktop version (1920x1200 pixels) become an extension of the initial laptop theme.  With more devices to track and screen real state to play with.
 ### 1st iteration
 ![screenshot](images/1920x1200.1.png)
 

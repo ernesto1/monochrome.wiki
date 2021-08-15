@@ -4,24 +4,24 @@ gDesklets allowed users to create widgets for their desktop; many people built t
 
 **Conky** was a breakthrough when it come to monitoring.  In its raw form it catered to the *command line text crowd* but I knew it could be harnessed to create stunning UI visuals.
 
-What follows is my journey into striving to create that visual eye candy to reflect a system's behaviour. 
+What follows is my journey into striving to create that visual eye candy to monitor a system. 
 
 # Proof of concept
 ## Into the conky worm hole
-The general idea was to have each device have a "physical form" and it's state information to be shown within it.  For example:
+The general idea was for each device to have a "physical form" and it's state information to be shown within it.  For example:
 
 - The laptop's battery would be a battery where you can see the energy being drained from it
-- The download speed would be represented by an ethernet port and any download traffic would be a graph flowin within it
+- The download speed would be represented by an ethernet port and any download traffic would be a graph flowing within it
 
 ![1st laptop](images/1366x768.1.png )
 
 ## Playing around with the lego pieces
-Since each device was its own *lego block* with uniform size, you can easily experimenting with the layout.
+Since each device was its own *lego block* with uniform size, you can easily experiment with the layout.
 
 - Since my laptop only had two cores, the CPU block could be enhanced to show this detail
-- To save space the memory and swap usage blocks were merged into one.  After all they are very related.
+- To save monitor space the memory and swap usage blocks were merged into one.  After all they are very related.
 - All disk and parition space usage details were put into a single row
-- I start polishing the icon's for wifi and memory
+- I start polishing the icons for wifi and memory
 
 ![2nd laptop](images/1366x768.2.png )
 
@@ -29,10 +29,10 @@ At a glance two things are becoming clear:
 
 - The widgets are too big and taking too much space!
 - Since red and green are complementary colors they draw your attention too much.  
-The purpose of the theme is too remain on the background and only **subtlety call** your attention for things that require it.  Essentially I have to change the color scheme.
+The purpose of the theme was to remain on the background and only **subtlety call** your attention for things that require it.  Essentially I have to change the color scheme.
 
 ## The idea starts to mature
-From the lessons learned we now have:
+From the lessons learned we change things further:
 
 - Instead of creating a sort of "panel" by putting the blocks together, each device would be its own icon.
 - The **size** of the device icons were **reduced**.  Sub 100 pixels is a good size for my small laptop resolution of 1366x768px.
@@ -44,20 +44,22 @@ From the lessons learned we now have:
 ![latest](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/1366x768.png)
 
 # Desktop mode
-The desktop version become an extension of the original laptop theme.  Ideas from the laptop domain were carried over now with more devices to track and screen real state to play with.
-## 1st iteration
+The desktop version become an extension of the original laptop theme.  Ideas from the laptop domain were carried over, now with more devices to track and screen real state to play with.
+## The humble start
 ![screenshot](images/1920x1200.1.png)
 
-## 2nd iteration
-- Experimenting with a new design for the hard drives
-- USB device icons would be highligted when they were connected
+## Redesigning the widgets for a desktop
+We start by creating all the device icons fresh.  The idea was to go big since space is not so much of a concern before.
+
+The connected/disconnected state of a USB devices would now be shown by the color grading of the icon.  Similar to an on/off light bulb.
 
 ![screenshot](images/1920x1200.2.png)
 
-## 3rd iteration
+## Polishing the ideas
 - Playing around with a left panel side bar
-- Hard drive designs were reimagened for a more polished look
-- The scheme for displaying connected and disconnected USB devices was changed.  You now have an idea of how many devices you have since they are listed on the left bar.
+- Hard drive designs were reimagened for a more sophisticated look
+- The scheme for displaying connected and disconnected USB devices was changed
+
 ![screenshot](images/1920x1200.3.png)
 
 ## 4th iteration
@@ -65,5 +67,8 @@ This iteration become the official version for a while.  Your **eyes** have to *
 ![desktop 4th](https://github.com/ernesto1/monochrome/blob/39e825bf410eb5451bf38c181b0a3c59e75d111d/images/large-v04.png)
 
 ## 5th iteration
-Embracing the use of the right panel bar
+Embracing the use of a right panel bar.
+
+The additional hard disk i/o conky was redesigned.  When placed on the side bar it felt too busy.
+
 ![latest](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/1920x1200.png)

@@ -49,7 +49,7 @@ The desktop version become an extension of the original laptop theme.  Ideas fro
 ![screenshot](images/1920x1200.1.png)
 
 ## Redesigning the widgets for a desktop
-We start by creating all the device icons fresh.  The idea was to go big since space is not so much of a concern before.
+We start by recreating all the device icons fresh.  The idea was to go big since space is no longer a concern.
 
 The connected/disconnected state of a USB devices would now be shown by the color grading of the icon.  Similar to an on/off light bulb.
 

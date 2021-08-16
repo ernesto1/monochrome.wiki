@@ -70,10 +70,9 @@ It was at this point that I release the conky theme for the first time on github
 ![desktop 4th](https://github.com/ernesto1/monochrome/blob/39e825bf410eb5451bf38c181b0a3c59e75d111d/images/large-v04.png)
 
 ## Theme maturity
-- Device images were resized in order to keep the height consistend across widgets.
-- Preference for a panel to be a single level.  
-Note the use of the bottom and right side of the screen for placing all the widgets.
-- Some elements were removed in order to reduce the clutter, ex. disk partition icons were replaced for a simple text listing, the fedora icon was removed.
+- Device images were resized in order to keep the height consistent across widgets.
+- Preference for a panel to be a single level.  No longer piling widgets together.
+- Some elements were removed in order to reduce the clutter, ex. disk partition icons were replaced by a simple text listing, the fedora icon was removed in order to make the theme distribution agnostic.
 - USB device state scheme was changed again
 
 ![latest](https://github.com/ernesto1/monochrome/blob/master/images/screenshots/1920x1200.png)

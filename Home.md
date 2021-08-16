@@ -46,3 +46,17 @@ The configuration for the different USB devices requires the mount point your di
 Fedora 32 places the mount point in the `/run/media/<user>` folder.  Where `<user>` is your user id.  My USB thumbdrive for example, is mounted under `/run/media/ernesto/sandisk`.  The `df` command explained in the prior section can help you with this.
 
 You have to **configure** the proper **mount point for each** of your USB devices.
+
+## Multi monitor setups
+If you run a multi monitor setup, the window compositor that you use (x11 or wayland) will influence on what monitor conky will be displayed.
+
+If you **alternate between** these two compositors, you will have to change the monitor configuration accordingly.  Unfortunately there is no way to "permanently assign" a monitor for conky to use. 
+
+The `xinerama_head` property tells conky on what monitor to display itself:
+
+Compositor|Values
+----------|------
+x11|0,1,2,...
+wayland|1,2,3,...
+
+Monitors are assigned values from left to right.  On wayland my left monitor would be `1` while the right one would be `2`.

@@ -12,7 +12,7 @@ lo              65536       27      0      0 0            27      0      0      
 virbr0           1500        0      0      0 0             0      0      0      0 BMU
 wlp4s0           1500    10041      0      0 0          7473      0      0      0 BMRU
 ```
-In Fedora 32, `enp6s0` is my ethernet card and `wlp4s0` is my wifi.  
+On Fedora 32, `enp6s0` is my ethernet card and `wlp4s0` is my wifi.  
 
 If you are not familiar with your distribution's naming convention, you can just plug the available values into the conky config until you see the network monitors registering activity for the right device.
 

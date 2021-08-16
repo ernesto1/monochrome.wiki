@@ -52,7 +52,7 @@ If you run a multi monitor setup, the window compositor that you use (x11 or way
 
 If you **alternate between** these two compositors, you will have to change the monitor configuration accordingly.  Unfortunately there is no way to "permanently assign" a monitor for conky to use. 
 
-The `xinerama_head` property tells conky on what monitor to display itself:
+The `xinerama_head` property tells conky on what monitor to show up:
 
 Compositor|Values
 ----------|------

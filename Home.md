@@ -17,9 +17,12 @@ On Fedora 32, `enp6s0` is my ethernet card and `wlp4s0` is my wifi.
 If you are not familiar with your distribution's naming convention, you can just plug the available values into the conky config until you see the network monitors registering activity for the right device.
 
 ## Package manager
-The `dnfPackageLookup.bash` script uses Fedora's pacakge manager `dnf` in order to query the repositories and check for new packages.
+The `dnfPackageLookup.bash` script uses Fedora's package manager `dnf` in order to query the repositories and check for new packages.
 
-If you come from a different distro, you will have to update this script to use your distro's package manager instead.
+If you come from a different distro, you will have to update this script to use your distro's package manager instead.  
+The script queries `dnf` for the list of updates and then *greps* that list in order to get the count.
+
+Your package manager should offer a similar command you can use.
 
 ## hard drive i/o
 The hard disk conky requires

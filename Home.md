@@ -55,11 +55,12 @@ If you run a multi monitor setup, the window compositor that you use (x11 or way
 
 If you **alternate between** these two compositors, you will have to change the monitor configuration accordingly.  Unfortunately there is no way to "permanently assign" a monitor for conky to use. 
 
-The `xinerama_head` property tells conky on what monitor to show up:
+The `xinerama_head` property tells conky on what monitor to show up.  Values start from 0, ex. 0,1,2,3.  
+Depending on the compositor, these values have a different interpretation.
 
-Compositor|Values
+Compositor|Value interpretation
 ----------|------
-x11|0,1,2,...
-wayland|1,2,3,...
+x11|0 is the primary monitor
+wayland|Monitor values are assigned based on their position from left to right, ex. left monitor is 0, right monitor is 1.
 
-Monitors are assigned values from left to right.  On wayland my left monitor would be `1` while the right one would be `2`.
+You will have to experiment with these values to see what works for you.

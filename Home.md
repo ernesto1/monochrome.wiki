@@ -63,4 +63,12 @@ Compositor|Value interpretation
 x11|0 is the primary monitor
 wayland|Monitor values are assigned based on their position from left to right, ex. left monitor is 0, right monitor is 1.
 
-You will have to experiment with these values to see what works for you.
+You will have to experiment with these values to see what works for your setup.
+
+### Selecting the monitor from the launch script
+The launch script allows you to select what monitor you would want conky to run on.  Just use the `--monitor` flag, example:
+
+```
+$ ~/conky/monochrome/launch.bash --laptop --monitor 1
+```
+This will launch conky on monitor 1

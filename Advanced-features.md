@@ -1,4 +1,3 @@
-# Advanced Features
 These are settings that allow you to perform further manipulations on the conky theme.
 
 ## Layout override

@@ -1,5 +1,5 @@
 # Items to configure
-These are the particular settings you may need to tweak in order to customize this conky configuration to your particular distribution/system.
+These are the particular settings you may need to tweak in order to customize this conky configuration to your particular linux distribution/system.
 ## Network devices
 Each linux distribution follows a different convention for naming their network devices.  Even Fedora at some point change their own convention.  Conky requires the **name of your wifi and/or ethernet card** in order to monitor its usage.
 

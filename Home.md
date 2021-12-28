@@ -4,6 +4,7 @@ These are the particular settings you may need to tweak in order to customize th
 Each linux distribution follows a different convention for naming their network devices.  Even Fedora at some point change their own convention.  Conky requires the **name of your wifi and/or ethernet card** in order to monitor its usage.
 
 Run the `netstat` command to find out what your device names are:
+
 ```
 $ netstat -i
 Iface             MTU    RX-OK RX-ERR RX-DRP RX-OVR    TX-OK TX-ERR TX-DRP TX-OVR Flg
@@ -19,10 +20,13 @@ If you are not familiar with your distribution's naming convention, you can just
 ## Package manager
 The `dnfPackageLookup.bash` script uses Fedora's package manager `dnf` in order to query the repositories and check for new packages.
 
-If you come from a different distro, you will have to update this script to use your distro's package manager instead.  
+If you use a different distro, you will have to update this script to use your distro's package manager instead.  
 The script queries `dnf` for the list of updates and then *greps* that list in order to get the count.
 
-Your package manager should offer a similar command you can use.
+Lines to change:
+
+- [Call to package manger app](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L38) to retrieve new packages
+- Grep command to [parse text file](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L39) and count number of new updates
 
 ## hard drive i/o
 The hard disk conky requires

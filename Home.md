@@ -20,8 +20,7 @@ If you are not familiar with your distribution's naming convention, you can just
 ## Package manager
 The `dnfPackageLookup.bash` script uses Fedora's package manager `dnf` in order to query the repositories and check for new packages.
 
-If you use a different distro, you will have to update this script to use your distro's package manager instead.  
-The script queries `dnf` for the list of updates and then *greps* that list in order to get the count.
+If you use a different linux distribution, you will have to update this script to use your distro's package manager instead.
 
 Lines to change:
 

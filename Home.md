@@ -42,8 +42,7 @@ Filesystem      Size  Used Avail Use% Mounted on
 /dev/sdc        2.7T  2.1T  541G  80% /media/photos  < a partition's mount point under /dev/sdc
 /dev/sdc        2.7T  1.1T  1.6T  41% /media/movies  < a partition's mount point under /dev/sdc
 ```
-Alternatively you could use *gnome disks* to get these details.
-
+Alternatively you could use *gnome disks* to get these details.  
 If your disk has multiple partitions, you will have to add each individual partition entry into the configuration.
 
 ## USB drives

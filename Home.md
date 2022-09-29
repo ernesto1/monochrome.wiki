@@ -1,7 +1,7 @@
 # Items to configure
 These are the particular settings you may need to tweak in order to customize this conky configuration to your particular linux distribution/system.
 ## Network devices
-Each linux distribution follows a different convention for naming their network devices.  Even Fedora at some point change their own convention.  Conky requires the **name of your wifi and/or ethernet card** in order to monitor its usage.
+Each linux distribution follows a different convention for naming their network devices.  Even Fedora at some point changed their own convention.  Conky requires the **name of your wifi and/or ethernet card** in order to monitor its usage.
 
 Run the `netstat` command to find out what your device names are:
 
@@ -18,8 +18,7 @@ On Fedora 32, `enp6s0` is my ethernet card and `wlp4s0` is my wifi.
 If you are not familiar with your distribution's naming convention, you can just plug the available values into the conky config until you see the network monitors registering activity for the right device.
 
 ## Package manager
-The `dnfPackageLookup.bash` script uses Fedora's package manager `dnf` in order to query the repositories and check for new packages.
-
+The `dnfPackageLookup.bash` script uses Fedora's package manager `dnf` in order to query the repositories and check for new packages.  
 If you use a different linux distribution, you will have to update this script to use your distro's package manager instead.
 
 Lines to change:

@@ -69,7 +69,7 @@ $ ~/conky/monochrome/launch.bash --glass --monitor 1
 This will launch conky on monitor 1
 
 ## Device Temperature
-Conky uses the linux hardware monitoring kernel API (HWMON) for retrieving the temperature of your devices.  Depending on your hardware you may be able to check the temperature of everything.
+Conky uses the linux hardware monitoring kernel API (HWMON) for retrieving the temperature of your devices.  Depending on your hardware you may be able to check the temperature of all your devices.
 
 To see what devices you have available, run
 
@@ -80,19 +80,23 @@ $ grep '' /sys/class/hwmon/hwmon*/name
 /sys/class/hwmon/hwmon2/name:BAT0
 /sys/class/hwmon/hwmon3/name:coretemp
 ```
-My cpu is under `coretemp`, in order to see how many temperature sensors are available run
+My cpu is under `coretemp` in `hwmon3`, in order to see how many temperature sensors are available run
 
 ```
-$ ls /sys/class/hwmon/hwmon3/temp*_input
-/sys/class/hwmon/hwmon3/temp2_input  
-/sys/class/hwmon/hwmon3/temp3_input
+$ grep '' /sys/class/hwmon/hwmon3/temp*_label
+/sys/class/hwmon/hwmon3/temp2_label:Core 0
+/sys/class/hwmon/hwmon3/temp3_label:Core 1
 ```
-For hard drives to show up you need to load the `drivetemp` module
+The `${hwmon ...}` conky variable is used to retrieve the corresponding temperature for each device.
+
+### Hard drives
+
+For hard drives to show up on `hwmon` you need to load the `drivetemp` module
 
 ```
 $ sudo modprobe drivetemp
 ```
-The module can be loaded upon boot with this command
+This module can be loaded on boot with this command
 
 ```
 # echo drivetemp > /etc/modules-load.d/drivetemp.conf

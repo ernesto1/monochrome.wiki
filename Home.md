@@ -5,7 +5,7 @@ Each linux distribution follows a different convention for naming their network 
 
 Run the `netstat` command to find out what your device names are:
 
-```
+```bash
 $ netstat -i
 Iface             MTU    RX-OK RX-ERR RX-DRP RX-OVR    TX-OK TX-ERR TX-DRP TX-OVR Flg
 enp6s0           1500        0      0      0 0             0      0      0      0 BMU
@@ -34,13 +34,13 @@ The hard disk conky requires
 
 You can run the `df -h` command to find these details, below is a simplified output of this command
 
-```
+```bash
 $ df -h
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        50G   26G   22G  55% /
 /dev/sda3       289G  119G  156G  44% /home
-/dev/sdc        2.7T  2.1T  541G  80% /media/photos  < a partition's mount point under /dev/sdc
-/dev/sdc        2.7T  1.1T  1.6T  41% /media/movies  < a partition's mount point under /dev/sdc
+/dev/sdc        2.7T  2.1T  541G  80% /media/photos  # a partition's mount point under /dev/sdc
+/dev/sdc        2.7T  1.1T  1.6T  41% /media/movies  # a partition's mount point under /dev/sdc
 ```
 Alternatively you could use *gnome disks* to get these details.  
 If your disk has multiple partitions, you will have to add each individual partition entry into the configuration.
@@ -63,7 +63,7 @@ Depending on the compositor, these values may yield different monitors.  You wil
 ### Selecting the monitor from the launch script
 The launch script allows you to select what monitor you want conky to run on.  Just use the `--monitor` flag, example:
 
-```
+```bash
 $ ~/conky/monochrome/launch.bash --glass --monitor 1
 ```
 This will launch conky on monitor 1
@@ -73,7 +73,7 @@ Conky uses the linux hardware monitoring kernel API (HWMON) for retrieving the t
 
 To see what devices you have available, run
 
-```
+```bash
 $ grep '' /sys/class/hwmon/hwmon*/name
 /sys/class/hwmon/hwmon0/name:ADP1
 /sys/class/hwmon/hwmon1/name:acpitz
@@ -82,7 +82,7 @@ $ grep '' /sys/class/hwmon/hwmon*/name
 ```
 My cpu is under `coretemp` in `hwmon3`, in order to see how many temperature sensors are available run
 
-```
+```bash
 $ grep '' /sys/class/hwmon/hwmon3/temp*_label
 /sys/class/hwmon/hwmon3/temp2_label:Core 0
 /sys/class/hwmon/hwmon3/temp3_label:Core 1
@@ -93,11 +93,11 @@ The `${hwmon ...}` conky variable is used to retrieve the corresponding temperat
 
 For hard drives to show up on `hwmon` you need to load the `drivetemp` module
 
-```
+```bash
 $ sudo modprobe drivetemp
 ```
 This module can be loaded on boot with this command
 
-```
+```bash
 # echo drivetemp > /etc/modules-load.d/drivetemp.conf
 ```

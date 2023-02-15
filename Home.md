@@ -26,6 +26,7 @@ Lines to change:
 - [Call to package manger app](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L66) to retrieve new packages info
 - [REGEX expression](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L67) used to parse the new packages text file and count the number of new updates
 - [Formatting](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L81) done to print the package information in conky
+- Optional | specify what [special packages you want highlighted](https://github.com/ernesto1/monochrome/blob/v6.0/dnfPackageLookup.bash#L80)
 
 ## hard drive i/o
 The hard disk conky requires

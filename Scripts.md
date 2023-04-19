@@ -16,7 +16,7 @@ Run the `$ ~/conky/monochrome/launch.bash -h` command to see all the flags the s
 **n.b.** `dnf` is specific to **fedora** linux.  If you use a different distro, you will have to [update the script](https://github.com/ernesto1/monochrome/wiki#package-manager) to use your distro's package manager.
 
 ## Now Playing Java App
-This command line java application will listen to the `dbus` for any music player playback signals.  It communicates the track currently being played with the music player conky through the use of files (see `/tmp/conky/musicplayer.*`).
+This command line java application will listen to the [dbus](https://www.baeldung.com/linux/dbus) for any music player playback signals.  It communicates the track currently being played with the music player conky through the use of files (see `/tmp/conky/musicplayer.*`).
 
 The application is reactive, ie. it runs dormant in the background until music player activity takes place.  
 It currently supports the **Rhythmbox** and **Spotify** music players.

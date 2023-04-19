@@ -35,12 +35,8 @@ Filesystem      Size  Used Avail Use% Mounted on
 Alternatively you could use *gnome disks* to get these details.  
 If your disk has multiple partitions, you will have to add each individual partition entry into the configuration.
 
-## USB drives
-The configuration for the different USB devices requires the mount point your distribution uses when you plug the device in.
-
-Fedora 32 places the mount point in the `/run/media/<user>` folder.  Where `<user>` is your user id.  My USB thumbdrive for example, is mounted under `/run/media/ernesto/sandisk`.  The `df` command explained in the prior section can help you with this.
-
-You have to **configure** the proper **mount point for each** of your USB devices.
+### USB hard drives and memory sticks
+USB drives are no different than plain hard drives.  The `df -h` command above will give you their device name as well as their mount points.
 
 ## Device Temperature
 Conky uses the linux hardware monitoring kernel API (HWMON) for retrieving the temperature of your devices.  Depending on your hardware you may be able to check the temperature of all your devices.

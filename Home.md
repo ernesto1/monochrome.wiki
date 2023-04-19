@@ -78,10 +78,10 @@ If you use a different linux distribution, you will have to update this script t
 
 Lines to change:
 
-- [Call to package manger app](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L76) to retrieve new packages info
-- [REGEX expression](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L77) used to parse the new packages text file and count the number of new updates
-- [Formatting](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L93-L94) done to print the package information in conky
-- Optional | specify what [special packages you want highlighted](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L91)
+- [Call to the package manager app](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L86) to retrieve the new package updates
+- [REGEX expression](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L87) used to parse the new packages text file and count the number of new updates
+- [Formatting](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L102-L103) done to print the package information in conky
+- Optional | specify what [special packages you want highlighted](https://github.com/ernesto1/monochrome/blob/master/dnfPackageLookup.bash#L100)
 
 ## Multi monitor setups
 If you run a multi monitor setup, the window compositor that you use (x11 or wayland) will influence on what monitor conky will be displayed.

@@ -1,4 +1,4 @@
-![launching conky from the terminal](../images/scripts.gif)
+![launching conky from the terminal](images/scripts.gif)
 ## Launcher script
 [This bash script](https://github.com/ernesto1/monochrome/blob/master/launch.bash) provides many convenient features for executing a conky theme.  
 Features:

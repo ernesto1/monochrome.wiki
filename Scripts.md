@@ -1,7 +1,7 @@
+![launching conky from the terminal](../images/scripts.gif)
 ## Launcher script
 [This bash script](https://github.com/ernesto1/monochrome/blob/master/launch.bash) provides many convenient features for executing a conky theme.  
 Features:
-
 - Launching multiple conky scripts in a directory
 - Selecting a monitor to run the conky configs on (multi monitor support)
 - Silencing conky log output

@@ -95,6 +95,6 @@ Depending on the compositor, these values may yield different monitors.  You wil
 The launch script allows you to select what monitor you want conky to run on.  Just use the `--monitor` flag, example:
 
 ```bash
-$ ~/conky/monochrome/launch.bash --glass --monitor 1
+$ ~/conky/monochrome/launch.bash --conky glass --monitor 1
 ```
 This will launch conky on monitor 1

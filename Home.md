@@ -17,8 +17,8 @@ On Fedora 32, `enp6s0` is my ethernet card and `wlp4s0` is my wifi.
 
 If you are not familiar with your distribution's naming convention, you can just plug the available values into the conky config until you see the network monitors registering activity for the right device.
 
-## hard drive i/o
-The hard disk conky requires
+## hard drive details
+Conky disk variables require one these details:
 - The device name, ex. `/dev/sdc`
 - The mount point of each partition within the disk, ex. `/media/movies`
 

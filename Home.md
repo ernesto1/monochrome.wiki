@@ -82,6 +82,13 @@ Lines to change:
 - [REGEX expression](https://github.com/ernesto1/monochrome/blob/f3cb86467a5319156774cb2165784e72c4939bdf/dnfPackageLookup.bash#L98) used to parse the new packages text file and count the number of new updates
 - Optional | specify what [special packages you want highlighted](https://github.com/ernesto1/monochrome/blob/f3cb86467a5319156774cb2165784e72c4939bdf/dnfPackageLookup.bash#L109)
 
+## Music Player Album Art
+By default the music player listener java application will store album art in the `/tmp/conky/albumArt` folder.  
+For better performance you can change this location in the configuration file `~/conky/monochrome/java/config.yaml` to a directory in your home folder.  Use the full directory path when changing the `albumArtDir` property.
+
+This is useful if you have a slow internet connection.  Album art image files will now be permanently cached even upon a system reboot.  
+The maximum image cache size is controlled by the `albumCacheSize` property.  The default max is 1GB.
+
 ## Multi monitor setups
 If you run a multi monitor setup, the window compositor that you use (x11 or wayland) will influence on what monitor conky will be displayed.
 

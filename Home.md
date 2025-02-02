@@ -17,8 +17,8 @@ On Fedora 32, `enp6s0` is my ethernet card and `wlp4s0` is my wifi.
 
 If you are not familiar with your distribution's naming convention, you can just plug the available values into the conky config until you see the network monitors registering activity for the right device.
 
-## hard drive details
-Conky disk variables require one these details:
+## Hard drive details
+Conky disk variables require one of these details:
 - The device name, ex. `/dev/sdc`
 - The mount point of each partition within the disk, ex. `/media/movies`
 
@@ -39,7 +39,7 @@ If your disk has multiple partitions, you will have to add each individual parti
 USB drives are no different than plain hard drives.  The `df -h` command above will give you their device name as well as their mount points.
 
 ## Device Temperature
-Conky uses the linux hardware monitoring kernel API (HWMON) for retrieving the temperature of your devices.  Depending on your hardware you may be able to check the temperature of all your devices.
+Conky uses the linux **h**ard**w**are **mon**itoring kernel API (HWMON) for retrieving the temperature of your devices.  Depending on your hardware you may be able to check the temperature of all your devices.
 
 To see what devices you have available, run
 
@@ -83,10 +83,11 @@ Lines to change:
 - Optional | specify what [special packages you want highlighted](https://github.com/ernesto1/monochrome/blob/f3cb86467a5319156774cb2165784e72c4939bdf/dnfPackageLookup.bash#L109)
 
 ## Music Player Album Art
-By default the music player d-bus listener java application will store album art in the `~/conky/monochrome/java/albumArt` folder.  
-You can change this setting in the `~/conky/monochrome/java/config.yaml` configuration file.  See the `albumArtDir` property.
-
-The maximum image cache size is controlled by the `albumCacheSize` property.  The default max is 1GB.
+* Configuration options are available in the `~/conky/monochrome/java/config.yaml` configuration file
+* By default the music player d-bus listener java application will store album art available on the web in the `~/conky/monochrome/java/albumArt` folder.  This applies to Spotify music.  
+You can change this setting with the `albumArtDir` property.
+* If you change the image cache folder, the new path has to be updated in the [blocks conky](https://github.com/ernesto1/monochrome/blob/v9.0/blocks/sidebar#L203).
+* The maximum image cache size is controlled by the `albumCacheSize` property.  The default max is 1GB.
 
 ## Multi monitor setups
 If you run a multi monitor setup, the window compositor that you use (x11 or wayland) will influence on what monitor conky will be displayed.

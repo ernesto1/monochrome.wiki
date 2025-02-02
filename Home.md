@@ -73,7 +73,7 @@ This module can be loaded on boot with this command
 ```
 
 ## Package manager
-The `dnfPackageLookup.bash` script uses Fedora's package manager `dnf` in order to query the repositories and check for new packages.  
+The `dnfPackageLookup.bash` script uses **Fedora**'s package manager `dnf` in order to query the repositories and check for new package updates.  
 If you use a different linux distribution, you will have to update this script to use your distro's package manager instead.
 
 Lines to change:
@@ -83,10 +83,9 @@ Lines to change:
 - Optional | specify what [special packages you want highlighted](https://github.com/ernesto1/monochrome/blob/f3cb86467a5319156774cb2165784e72c4939bdf/dnfPackageLookup.bash#L109)
 
 ## Music Player Album Art
-By default the music player listener java application will store album art in the `/tmp/conky/albumArt` folder.  
-For better performance you can change this location in the configuration file `~/conky/monochrome/java/config.yaml` to a directory in your home folder.  Use the full directory path when changing the `albumArtDir` property.
+By default the music player d-bus listener java application will store album art in the `~/conky/monochrome/java/albumArt` folder.  
+You can change this setting in the `~/conky/monochrome/java/config.yaml` configuration file.  See the `albumArtDir` property.
 
-This is useful if you have a slow internet connection.  Album art image files will now be permanently cached even upon a system reboot.  
 The maximum image cache size is controlled by the `albumCacheSize` property.  The default max is 1GB.
 
 ## Multi monitor setups

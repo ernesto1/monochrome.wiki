@@ -20,3 +20,8 @@ This command line java application will listen to the [dbus](https://www.baeldun
 
 The application is reactive, ie. it runs dormant in the background until music player activity takes place.  
 It currently supports the **Rhythmbox** and **Spotify** music players.
+
+## Advanced system metrics
+The [system.bash](https://github.com/ernesto1/monochrome/blob/master/system.bash) script makes use of the lightweight `vmstat` tool to retrieve the following operating system metrics:
+- CPU usage breakdown by user, system, iddle, waiting for i/o
+- Swap disk i/o

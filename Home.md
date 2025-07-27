@@ -86,7 +86,6 @@ Lines to change:
 * Configuration options are available in the `~/conky/monochrome/java/config.yaml` configuration file
 * By default the music player d-bus listener java application will store album art available on the web in the `~/conky/monochrome/java/albumArt` folder.  This applies to Spotify music.  
 You can change this setting with the `albumArtDir` property.
-* If you change the image cache folder, the new path has to be updated in the [blocks conky](https://github.com/ernesto1/monochrome/blob/v9.0/blocks/sidebar#L203).
 * The maximum image cache size is controlled by the `albumCacheSize` property.  The default max is 1GB.
 
 ## Multi monitor setups

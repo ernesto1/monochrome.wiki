@@ -29,8 +29,8 @@ $ df -h
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        50G   26G   22G  55% /
 /dev/sda3       289G  119G  156G  44% /home
-/dev/sdc        2.7T  2.1T  541G  80% /media/photos  # a partition's mount point under /dev/sdc
-/dev/sdc        2.7T  1.1T  1.6T  41% /media/movies  # a partition's mount point under /dev/sdc
+/dev/sdc1       2.7T  2.1T  541G  80% /media/photos  # a partition's mount point under /dev/sdc
+/dev/sdc2       2.7T  1.1T  1.6T  41% /media/movies  # a partition's mount point under /dev/sdc
 ```
 Alternatively you could use *gnome disks* to get these details.  
 If your disk has multiple partitions, you will have to add each individual partition entry into the configuration.
